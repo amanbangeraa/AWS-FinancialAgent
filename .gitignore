@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+.venv/
+
+# Build outputs
+dist/
+*.zip
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Testing
+/coverage
+
+# Misc
+.DS_Store
+Thumbs.db
